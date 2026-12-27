@@ -11,8 +11,8 @@
 
 ## Выживание
 
-* [Дом, спавн и варпы](play/travel.md)
-* [Чат и переводы](play/chat.md)
+* [Координаты и дорога домой](play/travel.md)
+* [Чат и обмен вещами](play/chat.md)
 * [Зачарования](play/enchants.md)
 * [Голос и пластинки](play/voice.md)
 * [Скины, позы и стойки](play/style.md)
