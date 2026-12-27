@@ -11,7 +11,7 @@
 
 ## Выживание
 
-* [Дом и телепортация](play/travel.md)
+* [Дом, спавн и варпы](play/travel.md)
 * [Чат и переводы](play/chat.md)
 * [Зачарования](play/enchants.md)
 * [Голос и пластинки](play/voice.md)

@@ -26,7 +26,7 @@ layout:
 <thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead>
 <tbody>
 <tr><td><strong>Зайти впервые</strong></td><td>Добавить сервер, создать аккаунт и начать играть.</td><td><a href="start/join.md">Как зайти на сервер</a></td></tr>
-<tr><td><strong>Встретиться с другом</strong></td><td>Сохранить дом и отправить запрос на телепортацию.</td><td><a href="play/travel.md">Дом и телепортация</a></td></tr>
+<tr><td><strong>Вернуться домой</strong></td><td>Сохранить базу, отметить шахту и встретиться с другом на спавне.</td><td><a href="play/travel.md">Дом, спавн и варпы</a></td></tr>
 <tr><td><strong>Найти команду</strong></td><td>Посмотреть примеры с ником, именем дома и суммой перевода.</td><td><a href="start/commands.md">Команды под рукой</a></td></tr>
 <tr><td><strong>Улучшить кирку</strong></td><td>Копать тоннели 3 × 3 или 5 × 5 и беречь постройки.</td><td><a href="play/enchants.md">Зачарования</a></td></tr>
 <tr><td><strong>Исследовать Незер</strong></td><td>Найти замок пиглинов и алтарь босса в Incendium.</td><td><a href="nether/incendium.md">Incendium</a></td></tr>
